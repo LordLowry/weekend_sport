@@ -3,748 +3,905 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Weekend Sports on TV | Ireland</title>
+<title>Sport on TV | Weekend 16–17 May 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #0d0f14;
-    --surface: #161920;
-    --card: #1e2230;
-    --card-hover: #252a3a;
-    --accent: #00e5a0;
-    --accent2: #ff4f4f;
-    --accent3: #f5a623;
-    --text: #e8ecf4;
-    --muted: #7a839a;
-    --border: #2a2f42;
-    --tab-active-bg: #00e5a0;
-    --tab-active-text: #0d0f14;
+    --red:    #c0392b;
+    --gold:   #d4a017;
+    --cream:  #fdf6e3;
+    --dark:   #1a0a00;
+    --brown:  #5c2d0a;
+    --tile:   #e8d5b0;
+    --border: #b8860b;
+    --muted:  #7a5c3a;
+    --shadow: rgba(90,30,0,0.18);
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
 
   body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'DM Sans', sans-serif;
+    background-color: var(--cream);
+    background-image:
+      radial-gradient(circle at 20% 80%, rgba(192,57,43,0.07) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(212,160,23,0.09) 0%, transparent 50%),
+      url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23b8860b' fill-opacity='0.05'%3E%3Cpath d='M30 30m-2 0a2 2 0 1 0 4 0a2 2 0 1 0-4 0M0 0h60v60H0z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    color: var(--dark);
+    font-family: 'Lato', sans-serif;
     min-height: 100vh;
-    font-size: 15px;
   }
 
-  /* HEADER */
+  /* ── HEADER ── */
   header {
-    background: linear-gradient(135deg, #0d0f14 0%, #161e2e 100%);
-    border-bottom: 1px solid var(--border);
-    padding: 18px 20px 0;
+    background: var(--red);
+    background-image: linear-gradient(135deg, #9b1c1c 0%, #c0392b 40%, #a93226 100%);
+    color: #fff;
+    padding: 0 0 0 0;
     position: sticky;
     top: 0;
     z-index: 100;
-    box-shadow: 0 4px 30px rgba(0,0,0,0.5);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.35);
   }
 
-  .header-top {
+  .header-inner {
     display: flex;
     align-items: center;
-    gap: 12px;
-    margin-bottom: 16px;
+    gap: 14px;
+    padding: 14px 18px 10px;
   }
 
-  .logo-icon {
-    width: 38px;
-    height: 38px;
-    background: var(--accent);
-    border-radius: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
+  .flag-stripe {
+    height: 5px;
+    background: linear-gradient(to right, #c0392b 33%, #d4a017 33%, #d4a017 66%, #c0392b 66%);
   }
 
-  .logo-icon svg { width: 22px; height: 22px; }
-
-  .header-title h1 {
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 1.7rem;
-    letter-spacing: 1.5px;
+  .bull-icon {
+    font-size: 2rem;
     line-height: 1;
-    color: var(--text);
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
   }
 
-  .header-title p {
-    font-size: 0.72rem;
-    color: var(--muted);
+  .header-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 900;
     letter-spacing: 0.5px;
-    margin-top: 2px;
+    line-height: 1.1;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.3);
   }
 
-  /* TABS */
+  .header-text p {
+    font-size: 0.7rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+    opacity: 0.85;
+    margin-top: 2px;
+    text-transform: uppercase;
+  }
+
+  .tz-badge {
+    margin-left: auto;
+    text-align: right;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 0.65rem;
+    letter-spacing: 0.5px;
+    line-height: 1.6;
+    color: #ffe8b0;
+  }
+
+  /* ── TABS ── */
   .tabs {
     display: flex;
-    gap: 4px;
+    border-top: 1px solid rgba(255,255,255,0.15);
   }
 
   .tab-btn {
     flex: 1;
-    padding: 10px 8px;
+    padding: 10px 6px;
     background: transparent;
     border: none;
     border-bottom: 3px solid transparent;
-    color: var(--muted);
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.82rem;
-    font-weight: 600;
+    color: rgba(255,255,255,0.65);
+    font-family: 'Playfair Display', serif;
+    font-size: 0.95rem;
+    font-weight: 700;
     cursor: pointer;
-    letter-spacing: 0.4px;
+    letter-spacing: 0.3px;
     transition: all 0.2s;
     text-align: center;
   }
 
-  .tab-btn .day-name {
-    display: block;
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 1.1rem;
-    letter-spacing: 1px;
-    line-height: 1.1;
-  }
+  .tab-btn .sub { display: block; font-family: 'Lato', sans-serif; font-size: 0.62rem; font-weight: 300; letter-spacing: 1px; opacity: 0.8; margin-top: 1px; }
+  .tab-btn:hover { color: #fff; }
+  .tab-btn.active { color: #ffe8b0; border-bottom-color: var(--gold); }
 
-  .tab-btn .day-date {
-    display: block;
-    font-size: 0.68rem;
-    font-weight: 400;
-    opacity: 0.8;
-  }
-
-  .tab-btn:hover { color: var(--text); }
-
-  .tab-btn.active {
-    color: var(--accent);
-    border-bottom-color: var(--accent);
-  }
-
-  /* CONTENT */
+  /* ── CONTENT ── */
   .content {
-    padding: 16px;
-    max-width: 700px;
+    padding: 14px 14px 30px;
+    max-width: 680px;
     margin: 0 auto;
   }
 
   .tab-panel { display: none; }
   .tab-panel.active { display: block; }
 
-  /* SPORT GROUP */
-  .sport-group {
-    margin-bottom: 8px;
-  }
-
-  /* EVENT CARD */
-  .event-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 13px 14px;
-    margin-bottom: 7px;
-    display: flex;
-    align-items: center;
-    gap: 13px;
-    transition: background 0.18s, border-color 0.18s;
-    cursor: default;
-  }
-
-  .event-card:hover {
-    background: var(--card-hover);
-    border-color: #3a4060;
-  }
-
-  .sport-emoji {
-    font-size: 1.5rem;
-    width: 36px;
-    height: 36px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: rgba(255,255,255,0.05);
-    border-radius: 8px;
-    flex-shrink: 0;
-  }
-
-  .event-info {
-    flex: 1;
-    min-width: 0;
-  }
-
-  .event-title {
-    font-weight: 600;
-    font-size: 0.9rem;
-    color: var(--text);
-    line-height: 1.3;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  .event-sub {
-    font-size: 0.75rem;
-    color: var(--muted);
-    margin-top: 2px;
-  }
-
-  .event-meta {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 4px;
-    flex-shrink: 0;
-  }
-
-  .event-time {
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 1.05rem;
-    letter-spacing: 1px;
-    color: var(--accent);
-    line-height: 1;
-  }
-
-  .event-channel {
-    font-size: 0.68rem;
-    font-weight: 600;
-    background: rgba(255,255,255,0.07);
-    color: var(--muted);
-    padding: 2px 6px;
-    border-radius: 4px;
-    letter-spacing: 0.3px;
-    white-space: nowrap;
-  }
-
-  /* channel colour tags */
-  .ch-bbc { background: rgba(255,79,79,0.15); color: #ff7a7a; }
-  .ch-rte { background: rgba(0,229,160,0.12); color: #00e5a0; }
-  .ch-sky { background: rgba(100,149,237,0.15); color: #7fb3ff; }
-  .ch-tnt { background: rgba(255,140,0,0.15); color: #ffb347; }
-  .ch-vm  { background: rgba(180,80,255,0.15); color: #cc88ff; }
-  .ch-gaa { background: rgba(0,229,160,0.12); color: #00e5a0; }
-  .ch-tg4 { background: rgba(0,229,160,0.12); color: #22dda0; }
-  .ch-itv { background: rgba(255,190,0,0.15); color: #ffd055; }
-
-  /* day badge */
+  /* ── DAY HEADER ── */
   .day-header {
     display: flex;
-    align-items: center;
+    align-items: baseline;
     gap: 10px;
-    margin: 6px 0 14px;
+    margin: 10px 0 14px;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 8px;
   }
 
   .day-label {
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 1.8rem;
-    letter-spacing: 2px;
-    color: var(--text);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: var(--red);
     line-height: 1;
   }
 
   .event-count {
-    font-size: 0.72rem;
-    font-weight: 600;
-    background: var(--border);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
     color: var(--muted);
-    padding: 3px 9px;
-    border-radius: 20px;
+    text-transform: uppercase;
   }
 
-  /* footer */
+  /* ── TIME LEGEND ── */
+  .tz-legend {
+    display: flex;
+    gap: 16px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 10px;
+    padding: 6px 12px;
+    background: rgba(212,160,23,0.08);
+    border: 1px solid rgba(184,134,11,0.2);
+    border-radius: 6px;
+  }
+
+  .tz-legend span { display: flex; align-items: center; gap: 5px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+  .dot-ire { background: #2980b9; }
+  .dot-esp { background: var(--red); }
+
+  /* ── EVENT CARD ── */
+  .event-card {
+    background: #fff;
+    border: 1px solid #e8d5b0;
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-bottom: 7px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    box-shadow: 0 2px 8px var(--shadow);
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+
+  .event-card:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px var(--shadow);
+  }
+
+  /* special: GAA cards */
+  .event-card.gaa { border-left-color: #27ae60; }
+  .event-card.gaa .event-time-ire { color: #27ae60; }
+
+  /* ── SPORT ICON ── */
+  .sport-icon {
+    font-size: 1.4rem;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: var(--tile);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 1px solid #d4c08a;
+  }
+
+  /* ── INFO ── */
+  .event-info { flex: 1; min-width: 0; }
+
+  .event-title {
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: var(--dark);
+    line-height: 1.3;
+  }
+
+  .event-sub {
+    font-size: 0.7rem;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  /* ── META ── */
+  .event-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 3px;
+    flex-shrink: 0;
+  }
+
+  .times {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 1px;
+  }
+
+  .time-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+
+  .time-flag { font-size: 0.75rem; line-height: 1; }
+  .event-time-ire { color: #2980b9; font-family: 'Lato', sans-serif; font-size: 0.82rem; }
+  .event-time-esp { color: var(--red); font-family: 'Lato', sans-serif; font-size: 0.82rem; }
+
+  .event-channel {
+    font-size: 0.63rem;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 4px;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+    background: var(--tile);
+    color: var(--brown);
+    border: 1px solid #d4c08a;
+  }
+
+  .ch-bbc  { background: #fde8e8; color: #c0392b; border-color: #f5a8a0; }
+  .ch-rte  { background: #e8f8f0; color: #1a7a45; border-color: #a0dfc0; }
+  .ch-sky  { background: #e8f0fd; color: #1a4a8a; border-color: #a0b8f0; }
+  .ch-tnt  { background: #fef4e0; color: #8a5a00; border-color: #f0d080; }
+  .ch-vm   { background: #f4e8fd; color: #6a1a9a; border-color: #d0a0f0; }
+  .ch-gaa  { background: #e8f8f0; color: #1a7a45; border-color: #a0dfc0; }
+  .ch-tg4  { background: #e8f8f0; color: #0a6e3a; border-color: #80d0a0; }
+  .ch-utv  { background: #e8f0fd; color: #3a3a8a; border-color: #a8a8f0; }
+  .ch-netflix { background: #fde8e8; color: #8a0000; border-color: #f08080; }
+
+  /* ── SECTION DIVIDER ── */
+  .section-divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 16px 0 8px;
+  }
+
+  .section-divider span {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--brown);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .section-divider::before,
+  .section-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--border), transparent);
+  }
+
+  /* ── ORNAMENT ── */
+  .ornament {
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--gold);
+    margin: 18px 0 4px;
+    letter-spacing: 4px;
+  }
+
   footer {
     text-align: center;
-    padding: 30px 16px 24px;
+    padding: 20px 16px 30px;
     color: var(--muted);
-    font-size: 0.72rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.5px;
     border-top: 1px solid var(--border);
-    margin-top: 20px;
+    margin-top: 10px;
+    line-height: 1.8;
   }
 
-  footer a { color: var(--accent); text-decoration: none; }
-
   @media (max-width: 400px) {
-    .header-title h1 { font-size: 1.4rem; }
-    .tab-btn .day-name { font-size: 1rem; }
-    .event-title { font-size: 0.85rem; }
+    .header-text h1 { font-size: 1.25rem; }
+    .day-label { font-size: 1.35rem; }
+    .event-title { font-size: 0.82rem; }
   }
 </style>
 </head>
 <body>
 
 <header>
-  <div class="header-top">
-    <div class="logo-icon">
-      <svg viewBox="0 0 24 24" fill="#0d0f14" xmlns="http://www.w3.org/2000/svg">
-        <path d="M21 3H3c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-9 13l-5-3 5-3v6z"/>
-      </svg>
+  <div class="flag-stripe"></div>
+  <div class="header-inner">
+    <div class="bull-icon">🐂</div>
+    <div class="header-text">
+      <h1>Sport on TV</h1>
+      <p>Ireland &nbsp;·&nbsp; 16–17 May 2026</p>
     </div>
-    <div class="header-title">
-      <h1>Weekend Sport on TV</h1>
-      <p>IRELAND · 24–26 APRIL 2026</p>
+    <div class="tz-badge">
+      🇮🇪 IST = UTC+1<br>
+      🇪🇸 CEST = UTC+2<br>
+      <strong>Spain is +1hr</strong>
     </div>
   </div>
   <nav class="tabs">
-    <button class="tab-btn active" onclick="switchTab('fri', this)">
-      <span class="day-name">Friday</span>
-      <span class="day-date">24 Apr</span>
+    <button class="tab-btn active" onclick="switchTab('sat',this)">
+      Saturday
+      <span class="sub">16 May</span>
     </button>
-    <button class="tab-btn" onclick="switchTab('sat', this)">
-      <span class="day-name">Saturday</span>
-      <span class="day-date">25 Apr</span>
-    </button>
-    <button class="tab-btn" onclick="switchTab('sun', this)">
-      <span class="day-name">Sunday</span>
-      <span class="day-date">26 Apr</span>
+    <button class="tab-btn" onclick="switchTab('sun',this)">
+      Sunday
+      <span class="sub">17 May</span>
     </button>
   </nav>
 </header>
 
 <div class="content">
 
-  <!-- ===== FRIDAY ===== -->
-  <div id="fri" class="tab-panel active">
+  <!-- ====== SATURDAY ====== -->
+  <div id="sat" class="tab-panel active">
+
     <div class="day-header">
-      <span class="day-label">Friday 24th</span>
-      <span class="event-count">16 events</span>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏈</div>
-      <div class="event-info"><div class="event-title">NFL Draft</div><div class="event-sub">American Football</div></div>
-      <div class="event-meta"><span class="event-time">01:00</span><span class="event-channel ch-sky">Sky Action</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⛳</div>
-      <div class="event-info"><div class="event-title">Golf – China Open</div><div class="event-sub">PGA Tour</div></div>
-      <div class="event-meta"><span class="event-time">05:30</span><span class="event-channel ch-sky">Sky Golf</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🎱</div>
-      <div class="event-info"><div class="event-title">Snooker World Championship</div><div class="event-sub">The Crucible, Sheffield</div></div>
-      <div class="event-meta"><span class="event-time">10:00</span><span class="event-channel ch-bbc">BBC Two</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏇</div>
-      <div class="event-info"><div class="event-title">Horse Racing – Sandown &amp; Perth</div><div class="event-sub">Live Racing</div></div>
-      <div class="event-meta"><span class="event-time">13:30</span><span class="event-channel ch-vm">VM One</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⛳</div>
-      <div class="event-info"><div class="event-title">Golf – New Orleans Classic</div><div class="event-sub">PGA Tour</div></div>
-      <div class="event-meta"><span class="event-time">13:45</span><span class="event-channel ch-sky">Sky Golf</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏏</div>
-      <div class="event-info"><div class="event-title">IPL – Royal Challengers v Gujarat Titans</div><div class="event-sub">Indian Premier League</div></div>
-      <div class="event-meta"><span class="event-time">14:50</span><span class="event-channel ch-sky">Sky Cricket</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Super Rugby – Crusaders v Waratahs</div><div class="event-sub">Super Rugby Pacific</div></div>
-      <div class="event-meta"><span class="event-time">08:35</span><span class="event-channel ch-sky">Sky Sports+</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">League of Ireland – Derry City v Shamrock Rovers</div><div class="event-sub">LOI Premier Division</div></div>
-      <div class="event-meta"><span class="event-time">19:00</span><span class="event-channel ch-vm">VM Two</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🎱</div>
-      <div class="event-info"><div class="event-title">Snooker World Championship</div><div class="event-sub">Evening Session</div></div>
-      <div class="event-meta"><span class="event-time">19:00</span><span class="event-channel ch-bbc">BBC Four</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏈</div>
-      <div class="event-info"><div class="event-title">NFL Draft</div><div class="event-sub">American Football</div></div>
-      <div class="event-meta"><span class="event-time">19:00</span><span class="event-channel ch-sky">Sky Action</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">Serie A – Napoli v Cremonese</div><div class="event-sub">Italian Football</div></div>
-      <div class="event-meta"><span class="event-time">19:45</span><span class="event-channel ch-tnt">TNT Sports 2</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">URC – Edinburgh v Sharks</div><div class="event-sub">United Rugby Championship</div></div>
-      <div class="event-meta"><span class="event-time">19:45</span><span class="event-channel ch-sky">Premier Sports 1</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">URC – Zebre v Dragons</div><div class="event-sub">United Rugby Championship</div></div>
-      <div class="event-meta"><span class="event-time">19:45</span><span class="event-channel ch-sky">Premier Sports 2</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Prem Rugby – Newcastle v Bristol</div><div class="event-sub">Premiership Rugby</div></div>
-      <div class="event-meta"><span class="event-time">19:45</span><span class="event-channel ch-tnt">TNT Sports 1</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">Premier League – Sunderland v Nottingham Forest</div><div class="event-sub">English Premier League</div></div>
-      <div class="event-meta"><span class="event-time">20:00</span><span class="event-channel ch-sky">Sky Prem</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">Championship – Leicester v Millwall</div><div class="event-sub">EFL Championship</div></div>
-      <div class="event-meta"><span class="event-time">20:00</span><span class="event-channel ch-sky">Sky Football</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Super League – Castleford v Hull</div><div class="event-sub">Rugby League Super League</div></div>
-      <div class="event-meta"><span class="event-time">20:00</span><span class="event-channel ch-sky">Sky Sports+</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Super League – Leeds v Dragons</div><div class="event-sub">Rugby League Super League</div></div>
-      <div class="event-meta"><span class="event-time">20:00</span><span class="event-channel ch-sky">Sky Sports+</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Super League – Warrington v Wigan</div><div class="event-sub">Rugby League Super League</div></div>
-      <div class="event-meta"><span class="event-time">20:00</span><span class="event-channel ch-sky">Sky Sports+</span></div>
-    </div>
-  </div>
-
-  <!-- ===== SATURDAY ===== -->
-  <div id="sat" class="tab-panel">
-    <div class="day-header">
-      <span class="day-label">Saturday 25th</span>
-      <span class="event-count">24 events</span>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⛳</div>
-      <div class="event-info"><div class="event-title">Golf – China Open</div><div class="event-sub">PGA Tour – Day 3</div></div>
-      <div class="event-meta"><span class="event-time">05:30</span><span class="event-channel ch-sky">Sky Golf</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Super Rugby – Hurricanes v Brumbies</div><div class="event-sub">Super Rugby Pacific</div></div>
-      <div class="event-meta"><span class="event-time">06:00</span><span class="event-channel ch-sky">Sky Sports+</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Super Rugby – Blues v Reds</div><div class="event-sub">Super Rugby Pacific</div></div>
-      <div class="event-meta"><span class="event-time">08:30</span><span class="event-channel ch-sky">Sky Sports+</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏏</div>
-      <div class="event-info"><div class="event-title">IPL – Delhi Capitals v Punjab Kings</div><div class="event-sub">Indian Premier League</div></div>
-      <div class="event-meta"><span class="event-time">10:50</span><span class="event-channel ch-sky">Sky Cricket</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🎱</div>
-      <div class="event-info"><div class="event-title">Snooker World Championship</div><div class="event-sub">The Crucible, Sheffield</div></div>
-      <div class="event-meta"><span class="event-time">10:00</span><span class="event-channel ch-bbc">BBC Two</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">Premier League – Fulham v Aston Villa</div><div class="event-sub">English Premier League</div></div>
-      <div class="event-meta"><span class="event-time">12:30</span><span class="event-channel ch-tnt">TNT Sports 1</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">Championship – West Brom v Ipswich</div><div class="event-sub">EFL Championship</div></div>
-      <div class="event-meta"><span class="event-time">12:30</span><span class="event-channel ch-sky">Sky Football</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">URC – Stormers v Glasgow</div><div class="event-sub">United Rugby Championship</div></div>
-      <div class="event-meta"><span class="event-time">12:45</span><span class="event-channel ch-sky">Premier Sports 1</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏇</div>
-      <div class="event-info"><div class="event-title">Horse Racing – Sandown &amp; Leicester</div><div class="event-sub">Live Racing</div></div>
-      <div class="event-meta"><span class="event-time">13:30</span><span class="event-channel ch-vm">VM One</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">GAA Football – Clare v Kerry</div><div class="event-sub">Munster SFC</div></div>
-      <div class="event-meta"><span class="event-time">14:00</span><span class="event-channel ch-gaa">GAA+</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Women's 6 Nations – England v Wales</div><div class="event-sub">Women's Six Nations</div></div>
-      <div class="event-meta"><span class="event-time">14:15</span><span class="event-channel ch-bbc">BBC Two</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⛳</div>
-      <div class="event-info"><div class="event-title">Golf – New Orleans Classic</div><div class="event-sub">PGA Tour – Day 3</div></div>
-      <div class="event-meta"><span class="event-time">15:00</span><span class="event-channel ch-sky">Sky Golf</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">URC – Lions v Connacht</div><div class="event-sub">United Rugby Championship</div></div>
-      <div class="event-meta"><span class="event-time">15:00</span><span class="event-channel ch-tg4">TG4</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">Premier League – Liverpool v Crystal Palace</div><div class="event-sub">English Premier League</div></div>
-      <div class="event-meta"><span class="event-time">15:00</span><span class="event-channel ch-sky">Sky Prem</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Super League – Bradford v Hull KR</div><div class="event-sub">Rugby League Super League</div></div>
-      <div class="event-meta"><span class="event-time">15:00</span><span class="event-channel ch-sky">Sky Sports+</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏈</div>
-      <div class="event-info"><div class="event-title">NFL Draft – Day 2</div><div class="event-sub">American Football</div></div>
-      <div class="event-meta"><span class="event-time">15:00</span><span class="event-channel ch-sky">Sky Action</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Prem Rugby – Saracens v Leicester</div><div class="event-sub">Premiership Rugby</div></div>
-      <div class="event-meta"><span class="event-time">15:05</span><span class="event-channel ch-tnt">TNT Sports 2</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏏</div>
-      <div class="event-info"><div class="event-title">IPL – Rajasthan v Sunrisers</div><div class="event-sub">Indian Premier League</div></div>
-      <div class="event-meta"><span class="event-time">14:50</span><span class="event-channel ch-sky">Sky Cricket</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">GAA Football – Leitrim v Galway</div><div class="event-sub">Connacht SFC</div></div>
-      <div class="event-meta"><span class="event-time">15:30</span><span class="event-channel ch-gaa">GAA+</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Women's 6 Nations – Italy v Scotland</div><div class="event-sub">Women's Six Nations</div></div>
-      <div class="event-meta"><span class="event-time">16:30</span><span class="event-channel ch-vm">VM Two</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">FA Cup – Man City v Southampton</div><div class="event-sub">FA Cup Semi-Final</div></div>
-      <div class="event-meta"><span class="event-time">17:15</span><span class="event-channel ch-bbc">BBC One</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">Premier League – Arsenal v Newcastle</div><div class="event-sub">English Premier League</div></div>
-      <div class="event-meta"><span class="event-time">17:30</span><span class="event-channel ch-sky">Sky Prem</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">SPL – Celtic v Falkirk</div><div class="event-sub">Scottish Premiership</div></div>
-      <div class="event-meta"><span class="event-time">17:30</span><span class="event-channel ch-sky">Sky Football</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">GAA Football – Fermanagh v Armagh</div><div class="event-sub">Ulster SFC</div></div>
-      <div class="event-meta"><span class="event-time">17:30</span><span class="event-channel ch-gaa">GAA+</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Super League – St Helens v Wakefield</div><div class="event-sub">Rugby League Super League</div></div>
-      <div class="event-meta"><span class="event-time">17:30</span><span class="event-channel ch-sky">Sky Sports+</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Prem Rugby – Northampton v Bath</div><div class="event-sub">Premiership Rugby</div></div>
-      <div class="event-meta"><span class="event-time">17:30</span><span class="event-channel ch-tnt">TNT Sports 2</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">URC – Munster v Ulster</div><div class="event-sub">United Rugby Championship</div></div>
-      <div class="event-meta"><span class="event-time">17:30</span><span class="event-channel ch-sky">Premier Sports 1</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🏑</div>
-      <div class="event-info"><div class="event-title">Hurling – Kilkenny v Wexford</div><div class="event-sub">Leinster SHC</div></div>
-      <div class="event-meta"><span class="event-time">18:30</span><span class="event-channel ch-gaa">GAA+</span></div>
-    </div>
-
-    <div class="event-card">
-      <div class="sport-emoji">🎱</div>
-      <div class="event-info"><div class="event-title">Snooker World Championship</div><div class="event-sub">Evening Session</div></div>
-      <div class="event-meta"><span class="event-time">19:00</span><span class="event-channel ch-bbc">BBC Four</span></div>
-    </div>
-  </div>
-
-  <!-- ===== SUNDAY ===== -->
-  <div id="sun" class="tab-panel">
-    <div class="day-header">
-      <span class="day-label">Sunday 26th</span>
+      <span class="day-label">Sábado 16</span>
       <span class="event-count">18 events</span>
     </div>
 
+    <div class="tz-legend">
+      <span><span class="dot dot-ire"></span>🇮🇪 Irish Time (IST)</span>
+      <span><span class="dot dot-esp"></span>🇪🇸 Spain Time (CEST = +1hr)</span>
+    </div>
+
+    <div class="section-divider"><span>⛳ Golf</span></div>
+
     <div class="event-card">
-      <div class="sport-emoji">🥊</div>
-      <div class="event-info"><div class="event-title">UFC – Sterling v Zalal</div><div class="event-sub">UFC Fight Night</div></div>
-      <div class="event-meta"><span class="event-time">01:00</span><span class="event-channel ch-tnt">TNT Sports 1</span></div>
+      <div class="sport-icon">⛳</div>
+      <div class="event-info"><div class="event-title">PGA Championship</div><div class="event-sub">Golf – Major</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">15:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">16:00</span></div>
+        </div>
+        <span class="event-channel ch-sky">Sky Golf</span>
+      </div>
+    </div>
+
+    <div class="section-divider"><span>🏇 Racing</span></div>
+
+    <div class="event-card">
+      <div class="sport-icon">🏇</div>
+      <div class="event-info"><div class="event-title">Horse Racing – York &amp; Newmarket</div><div class="event-sub">Live Flat Racing</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">13:15</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">14:15</span></div>
+        </div>
+        <span class="event-channel ch-utv">UTV</span>
+      </div>
+    </div>
+
+    <div class="section-divider"><span>⚽ Football</span></div>
+
+    <div class="event-card">
+      <div class="sport-icon">⚽</div>
+      <div class="event-info"><div class="event-title">SPL – Celtic v Hearts</div><div class="event-sub">Scottish Premiership</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">12:30</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">13:30</span></div>
+        </div>
+        <span class="event-channel ch-sky">Sky Main</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">⛳</div>
-      <div class="event-info"><div class="event-title">Golf – China Open Final Round</div><div class="event-sub">PGA Tour</div></div>
-      <div class="event-meta"><span class="event-time">05:00</span><span class="event-channel ch-sky">Sky Golf</span></div>
+      <div class="sport-icon">🏆</div>
+      <div class="event-info"><div class="event-title">FA Cup Final – Chelsea v Man City</div><div class="event-sub">FA Cup Final, Wembley</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">15:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">16:00</span></div>
+        </div>
+        <span class="event-channel ch-bbc">BBC One</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Super Rugby – Highlanders v Moana Pasifika</div><div class="event-sub">Super Rugby Pacific</div></div>
-      <div class="event-meta"><span class="event-time">02:55</span><span class="event-channel ch-sky">Sky Sports+</span></div>
+      <div class="sport-icon">📺</div>
+      <div class="event-info"><div class="event-title">Prem MOTD</div><div class="event-sub">Match of the Day Highlights</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">22:20</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">23:20</span></div>
+        </div>
+        <span class="event-channel ch-bbc">BBC One</span>
+      </div>
+    </div>
+
+    <div class="section-divider"><span>🏉 Rugby</span></div>
+
+    <div class="event-card">
+      <div class="sport-icon">🏉</div>
+      <div class="event-info"><div class="event-title">URC – Sharks v Zebre</div><div class="event-sub">United Rugby Championship</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">12:45</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">13:45</span></div>
+        </div>
+        <span class="event-channel ch-sky">Prem Sports 2</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">🎱</div>
-      <div class="event-info"><div class="event-title">Snooker World Championship</div><div class="event-sub">The Crucible, Sheffield</div></div>
-      <div class="event-meta"><span class="event-time">10:00</span><span class="event-channel ch-bbc">BBC Two</span></div>
+      <div class="sport-icon">🏉</div>
+      <div class="event-info"><div class="event-title">URC – Bulls v Benetton</div><div class="event-sub">United Rugby Championship</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">15:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">16:00</span></div>
+        </div>
+        <span class="event-channel ch-sky">Prem Sports 2</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">🏏</div>
-      <div class="event-info"><div class="event-title">IPL – Gujarat Titans v Chennai Super Kings</div><div class="event-sub">Indian Premier League</div></div>
-      <div class="event-meta"><span class="event-time">10:50</span><span class="event-channel ch-sky">Sky Cricket</span></div>
+      <div class="sport-icon">🏉</div>
+      <div class="event-info"><div class="event-title">Prem Rugby – Harlequins v Exeter</div><div class="event-sub">Gallagher Premiership</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">16:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">17:00</span></div>
+        </div>
+        <span class="event-channel ch-tnt">TNT Sports 2</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">Championship – Coventry v Wrexham</div><div class="event-sub">EFL Championship</div></div>
-      <div class="event-meta"><span class="event-time">12:00</span><span class="event-channel ch-sky">Sky Football</span></div>
+      <div class="sport-icon">🏉</div>
+      <div class="event-info"><div class="event-title">URC – Leinster v Ospreys</div><div class="event-sub">United Rugby Championship</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">17:15</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">18:15</span></div>
+        </div>
+        <span class="event-channel ch-tg4">TG4</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">🏍️</div>
-      <div class="event-info"><div class="event-title">MotoGP – Grand Prix of Spain</div><div class="event-sub">MotoGP World Championship</div></div>
-      <div class="event-meta"><span class="event-time">12:15</span><span class="event-channel ch-tnt">TNT Sports 2</span></div>
+      <div class="sport-icon">🏉</div>
+      <div class="event-info"><div class="event-title">URC – Scarlets v Dragons</div><div class="event-sub">United Rugby Championship</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">17:15</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">18:15</span></div>
+        </div>
+        <span class="event-channel ch-sky">Prem Sports 2</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">🏑</div>
-      <div class="event-info"><div class="event-title">Hurling – Cork v Limerick</div><div class="event-sub">Munster SHC Round 2</div></div>
-      <div class="event-meta"><span class="event-time">14:00</span><span class="event-channel ch-rte">RTÉ Two</span></div>
+      <div class="sport-icon">🏉</div>
+      <div class="event-info"><div class="event-title">Prem Rugby – Saracens v Gloucester</div><div class="event-sub">Gallagher Premiership</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">18:30</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">19:30</span></div>
+        </div>
+        <span class="event-channel ch-tnt">TNT Sports 2</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">GAA Football – Donegal v Down</div><div class="event-sub">Ulster SFC Quarter-Final</div></div>
-      <div class="event-meta"><span class="event-time">15:00</span><span class="event-channel ch-gaa">GAA+</span></div>
+      <div class="sport-icon">🏉</div>
+      <div class="event-info"><div class="event-title">URC – Munster v Lions</div><div class="event-sub">United Rugby Championship</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">19:45</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">20:45</span></div>
+        </div>
+        <span class="event-channel ch-sky">Prem Sports 1</span>
+      </div>
+    </div>
+
+    <div class="section-divider"><span>🏑 GAA – Hurling</span></div>
+
+    <div class="event-card gaa">
+      <div class="sport-icon">🏑</div>
+      <div class="event-info"><div class="event-title">Leinster SHC – Galway v Dublin</div><div class="event-sub">Pearse Stadium, Salthill</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">16:30</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">17:30</span></div>
+        </div>
+        <span class="event-channel ch-gaa">GAA+</span>
+      </div>
+    </div>
+
+    <div class="event-card gaa">
+      <div class="sport-icon">🏑</div>
+      <div class="event-info"><div class="event-title">Munster SHC – Tipperary v Clare</div><div class="event-sub">FBD Semple Stadium, Thurles</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">19:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">20:00</span></div>
+        </div>
+        <span class="event-channel ch-gaa">GAA+</span>
+      </div>
+    </div>
+
+    <div class="section-divider"><span>🏐 GAA – Football</span></div>
+
+    <div class="event-card gaa">
+      <div class="sport-icon">🏐</div>
+      <div class="event-info"><div class="event-title">Tailteann Cup – Down v Leitrim</div><div class="event-sub">Páirc Esler, Newry</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">18:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">19:00</span></div>
+        </div>
+        <span class="event-channel ch-gaa">GAA+</span>
+      </div>
+    </div>
+
+    <div class="event-card gaa">
+      <div class="sport-icon">🏐</div>
+      <div class="event-info"><div class="event-title">Munster SHC – Limerick v Waterford ★</div><div class="event-sub">Ulster SFC Semi – Monaghan v Armagh</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">19:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">20:00</span></div>
+        </div>
+        <span class="event-channel ch-rte">RTÉ 2</span>
+      </div>
+    </div>
+
+    <div class="event-card gaa">
+      <div class="sport-icon">📺</div>
+      <div class="event-info"><div class="event-title">The Saturday Game</div><div class="event-sub">GAA Highlights &amp; Analysis</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">21:30</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">22:30</span></div>
+        </div>
+        <span class="event-channel ch-rte">RTÉ 2</span>
+      </div>
+    </div>
+
+    <div class="section-divider"><span>🥊 MMA / UFC</span></div>
+
+    <div class="event-card">
+      <div class="sport-icon">🥊</div>
+      <div class="event-info"><div class="event-title">UFC – Allen v Costa</div><div class="event-sub">UFC Fight Night</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">01:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">02:00</span></div>
+        </div>
+        <span class="event-channel ch-tnt">TNT Sports 1</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">FA Cup – Chelsea v Leeds</div><div class="event-sub">FA Cup Semi-Final</div></div>
-      <div class="event-meta"><span class="event-time">15:00</span><span class="event-channel ch-tnt">TNT Sports 1</span></div>
+      <div class="sport-icon">🥋</div>
+      <div class="event-info"><div class="event-title">MMA – Ronda Rousey v Gina Carano</div><div class="event-sub">MMA</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">04:30</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">05:30</span></div>
+        </div>
+        <span class="event-channel ch-netflix">Netflix</span>
+      </div>
+    </div>
+
+  </div><!-- /sat -->
+
+
+  <!-- ====== SUNDAY ====== -->
+  <div id="sun" class="tab-panel">
+
+    <div class="day-header">
+      <span class="day-label">Domingo 17</span>
+      <span class="event-count">20 events</span>
+    </div>
+
+    <div class="tz-legend">
+      <span><span class="dot dot-ire"></span>🇮🇪 Irish Time (IST)</span>
+      <span><span class="dot dot-esp"></span>🇪🇸 Spain Time (CEST = +1hr)</span>
+    </div>
+
+    <div class="section-divider"><span>🏍️ MotoGP</span></div>
+
+    <div class="event-card">
+      <div class="sport-icon">🏍️</div>
+      <div class="event-info"><div class="event-title">MotoGP – GP of Catalunya</div><div class="event-sub">Circuit de Barcelona-Catalunya</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">12:15</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">13:15</span></div>
+        </div>
+        <span class="event-channel ch-tnt">TNT Sports 2</span>
+      </div>
+    </div>
+
+    <div class="section-divider"><span>⛳ Golf</span></div>
+
+    <div class="event-card">
+      <div class="sport-icon">⛳</div>
+      <div class="event-info"><div class="event-title">PGA Championship – Final Round</div><div class="event-sub">Golf – Major</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">16:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">17:00</span></div>
+        </div>
+        <span class="event-channel ch-sky">Sky Golf</span>
+      </div>
+    </div>
+
+    <div class="section-divider"><span>🏉 Rugby</span></div>
+
+    <div class="event-card">
+      <div class="sport-icon">🏉</div>
+      <div class="event-info"><div class="event-title">Women's 6 Nations – Wales v Italy</div><div class="event-sub">Women's Six Nations</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">12:15</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">13:15</span></div>
+        </div>
+        <span class="event-channel ch-bbc">BBC Two</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">⛳</div>
-      <div class="event-info"><div class="event-title">Golf – New Orleans Classic Final Round</div><div class="event-sub">PGA Tour</div></div>
-      <div class="event-meta"><span class="event-time">15:00</span><span class="event-channel ch-sky">Sky Golf</span></div>
+      <div class="sport-icon">🏉</div>
+      <div class="event-info"><div class="event-title">Prem Rugby – Sale v Leicester</div><div class="event-sub">Gallagher Premiership</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">15:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">16:00</span></div>
+        </div>
+        <span class="event-channel ch-tnt">TNT Sports 1</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">🏏</div>
-      <div class="event-info"><div class="event-title">IPL – Lucknow v Kolkata Knight Riders</div><div class="event-sub">Indian Premier League</div></div>
-      <div class="event-meta"><span class="event-time">14:50</span><span class="event-channel ch-sky">Sky Cricket</span></div>
+      <div class="sport-icon">🏉</div>
+      <div class="event-info"><div class="event-title">Women's 6 Nations – France v England</div><div class="event-sub">Women's Six Nations</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">16:45</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">17:45</span></div>
+        </div>
+        <span class="event-channel ch-bbc">BBC iPlayer</span>
+      </div>
+    </div>
+
+    <div class="section-divider"><span>⚽ Football</span></div>
+
+    <div class="event-card">
+      <div class="sport-icon">⚽</div>
+      <div class="event-info"><div class="event-title">Premier League – Man Utd v Notts Forest</div><div class="event-sub">English Premier League</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">12:30</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">13:30</span></div>
+        </div>
+        <span class="event-channel ch-sky">Sky Prem</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Prem Rugby – Gloucester v Exeter</div><div class="event-sub">Premiership Rugby</div></div>
-      <div class="event-meta"><span class="event-time">15:30</span><span class="event-channel ch-tnt">TNT Sports 2</span></div>
+      <div class="sport-icon">⚽</div>
+      <div class="event-info"><div class="event-title">SPL – Livingston v Kilmarnock</div><div class="event-sub">Scottish Premiership</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">14:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">15:00</span></div>
+        </div>
+        <span class="event-channel ch-sky">Prem Sports 1</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">GAA Football – Mayo v Roscommon</div><div class="event-sub">Connacht SFC</div></div>
-      <div class="event-meta"><span class="event-time">16:00</span><span class="event-channel ch-rte">RTÉ Two</span></div>
+      <div class="sport-icon">⚽</div>
+      <div class="event-info"><div class="event-title">Prem – Leeds Utd v Brighton</div><div class="event-sub">English Premier League</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">15:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">16:00</span></div>
+        </div>
+        <span class="event-channel ch-sky">Sky Main</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">Premier League – Brighton v Chelsea</div><div class="event-sub">English Premier League</div></div>
-      <div class="event-meta"><span class="event-time">16:00</span><span class="event-channel ch-sky">Sky Prem</span></div>
+      <div class="sport-icon">⚽</div>
+      <div class="event-info"><div class="event-title">Prem – Everton v Sunderland</div><div class="event-sub">English Premier League</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">15:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">16:00</span></div>
+        </div>
+        <span class="event-channel ch-sky">Sky Prem</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">SPL – Hibs v Hearts</div><div class="event-sub">Scottish Premiership</div></div>
-      <div class="event-meta"><span class="event-time">16:30</span><span class="event-channel ch-sky">Sky Football</span></div>
+      <div class="sport-icon">⚽</div>
+      <div class="event-info"><div class="event-title">Prem – Brentford v Crystal Palace</div><div class="event-sub">English Premier League</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">15:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">16:00</span></div>
+        </div>
+        <span class="event-channel ch-sky">Sky Football</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">🎱</div>
-      <div class="event-info"><div class="event-title">Snooker World Championship</div><div class="event-sub">Evening Session</div></div>
-      <div class="event-meta"><span class="event-time">19:00</span><span class="event-channel ch-bbc">BBC Four</span></div>
+      <div class="sport-icon">⚽</div>
+      <div class="event-info"><div class="event-title">Prem – Wolves v Fulham</div><div class="event-sub">English Premier League</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">15:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">16:00</span></div>
+        </div>
+        <span class="event-channel ch-sky">Sky F1</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">Serie A – AC Milan v Juventus</div><div class="event-sub">Italian Football</div></div>
-      <div class="event-meta"><span class="event-time">19:45</span><span class="event-channel ch-tnt">TNT Sports 1</span></div>
+      <div class="sport-icon">⚽</div>
+      <div class="event-info"><div class="event-title">Prem – Newcastle v West Ham</div><div class="event-sub">English Premier League</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">17:30</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">18:30</span></div>
+        </div>
+        <span class="event-channel ch-sky">Sky Prem</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">🏉</div>
-      <div class="event-info"><div class="event-title">Women's 6 Nations – Highlights</div><div class="event-sub">Weekend Round-up</div></div>
-      <div class="event-meta"><span class="event-time">20:00</span><span class="event-channel ch-vm">VM Two</span></div>
+      <div class="sport-icon">⚽</div>
+      <div class="event-info"><div class="event-title">W6N – Women's 6N Highlights</div><div class="event-sub">Weekend Round-Up</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">22:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">23:00</span></div>
+        </div>
+        <span class="event-channel ch-vm">VM Two</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">GAA – The Sunday Game</div><div class="event-sub">Live &amp; Highlights</div></div>
-      <div class="event-meta"><span class="event-time">21:30</span><span class="event-channel ch-rte">RTÉ Two</span></div>
+      <div class="sport-icon">📺</div>
+      <div class="event-info"><div class="event-title">Prem – MOTD</div><div class="event-sub">Match of the Day</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">22:30</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">23:30</span></div>
+        </div>
+        <span class="event-channel ch-bbc">BBC One</span>
+      </div>
+    </div>
+
+    <div class="section-divider"><span>🏇 Racing</span></div>
+
+    <div class="event-card">
+      <div class="sport-icon">🏇</div>
+      <div class="event-info"><div class="event-title">Horse Racing – Naas</div><div class="event-sub">Irish Flat Racing</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">14:15</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">15:15</span></div>
+        </div>
+        <span class="event-channel ch-tg4">TG4</span>
+      </div>
     </div>
 
     <div class="event-card">
-      <div class="sport-emoji">⚽</div>
-      <div class="event-info"><div class="event-title">Premier League – MOTD</div><div class="event-sub">Match of the Day</div></div>
-      <div class="event-meta"><span class="event-time">22:30</span><span class="event-channel ch-bbc">BBC One</span></div>
+      <div class="sport-icon">🏇</div>
+      <div class="event-info"><div class="event-title">Horse Racing – Hamilton</div><div class="event-sub">UK Flat Racing</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">15:30</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">16:30</span></div>
+        </div>
+        <span class="event-channel ch-utv">UTV</span>
+      </div>
     </div>
-  </div>
 
-</div>
+    <div class="section-divider"><span>🏑 GAA – Hurling</span></div>
 
+    <div class="event-card gaa">
+      <div class="sport-icon">🏑</div>
+      <div class="event-info"><div class="event-title">Munster SHC – Limerick v Waterford</div><div class="event-sub">TUS Gaelic Grounds, Limerick</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">15:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">16:00</span></div>
+        </div>
+        <span class="event-channel ch-gaa">GAA+</span>
+      </div>
+    </div>
+
+    <div class="section-divider"><span>🏐 GAA – Football FINALS 🏆</span></div>
+
+    <div class="event-card gaa">
+      <div class="sport-icon">🏆</div>
+      <div class="event-info">
+        <div class="event-title">Leinster SFC Final – Dublin v Westmeath</div>
+        <div class="event-sub">Páirc an Chrócaigh, Dublin · Leinster Final</div>
+      </div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">14:00</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">15:00</span></div>
+        </div>
+        <span class="event-channel ch-rte">RTÉ 2</span>
+      </div>
+    </div>
+
+    <div class="event-card gaa">
+      <div class="sport-icon">🏐</div>
+      <div class="event-info">
+        <div class="event-title">Ulster SFC – Monaghan v Armagh</div>
+        <div class="event-sub">St Tiernach's Park, Clones · Ulster SFC Semi-Final</div>
+      </div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">16:15</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">17:15</span></div>
+        </div>
+        <span class="event-channel ch-rte">RTÉ 2</span>
+      </div>
+    </div>
+
+    <div class="event-card gaa">
+      <div class="sport-icon">📺</div>
+      <div class="event-info"><div class="event-title">The Sunday Game</div><div class="event-sub">GAA Highlights &amp; Analysis</div></div>
+      <div class="event-meta">
+        <div class="times">
+          <div class="time-row"><span class="time-flag">🇮🇪</span><span class="event-time-ire">21:30</span></div>
+          <div class="time-row"><span class="time-flag">🇪🇸</span><span class="event-time-esp">22:30</span></div>
+        </div>
+        <span class="event-channel ch-rte">RTÉ 2</span>
+      </div>
+    </div>
+
+  </div><!-- /sun -->
+
+</div><!-- /content -->
+
+<div class="ornament">✦ ✦ ✦</div>
 <footer>
-  <p>Times shown in Irish time (IST) &middot; All listings subject to change</p>
-  <p style="margin-top:6px">Sources: Sky Sports, BBC, RTÉ, Virgin Media, TG4, TNT Sports, GAA+</p>
+  🇮🇪 IST = UTC+1 &nbsp;|&nbsp; 🇪🇸 CEST = UTC+2 &nbsp;|&nbsp; Spain is always 1 hour ahead of Ireland in summer<br>
+  All listings subject to change · Sources: RTÉ, Sky Sports, BBC, TG4, GAA+, Virgin Media, TNT Sports
 </footer>
 
 <script>
